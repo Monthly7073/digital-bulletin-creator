@@ -1,0 +1,20 @@
+# Digital Bulletin Creator
+
+A self-contained progressive web app (PWA) for churches that makes the weekly phone bulletin. Staff use only, not for parishioners.
+
+- **Create from PDF:** builds the phone page from the finished bulletin PDF, with the church's name, logo, favicon, colors and an Advertisements section at the end.
+- **Edit a phone page:** makes small fixes (move, delete, retype, describe pictures, split articles) without building again. A page you just built opens there with **Edit this page**.
+
+Everything runs in the browser. Nothing is uploaded.
+
+**Current version:** 1.0
+
+## Install
+
+Open https://monthly7073.github.io/digital-bulletin-creator/ in Chrome or Edge and use the browser's Install option (or the app's Install app button). The installed app updates itself when a new version is published; the address never changes.
+
+## Versions
+
+Each version is a GitHub release (v1.0, v1.1, ...) with a copy of the file attached as `digital-bulletin-creator-<version>.html`. The live app is always `index.html`.
+
+This app replaces the earlier [Bulletin from PDF](https://github.com/Monthly7073/bulletin-from-pdf-app) and [Bulletin Phone Page Editor](https://github.com/Monthly7073/bulletin-phone-page-editor) apps.
