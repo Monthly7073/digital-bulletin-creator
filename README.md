@@ -2,12 +2,12 @@
 
 A self-contained progressive web app (PWA) for churches that makes the weekly phone bulletin. Staff use only, not for parishioners.
 
-- **Create from PDF:** builds the phone page from the finished bulletin PDF, with the church's name, logo, favicon, colors and an Advertisements section at the end. The cover is left out unless you tick it; then you choose whether it becomes articles or stays one picture.
+- **Create from PDF:** builds the phone page from the finished bulletin PDF, with the church's name, logo, favicon, colors, social media links and an Advertisements section at the end. The cover is left out unless you tick it; then you choose whether it becomes articles or stays one picture.
 - **Edit a phone page:** makes small fixes (move, delete, retype, describe or replace pictures, split articles) without building again. A page you just built opens there with **Edit this page**.
 
 Everything runs in the browser. Nothing is uploaded.
 
-**Current version:** 1.4
+**Current version:** 1.5
 
 ## Install
 
