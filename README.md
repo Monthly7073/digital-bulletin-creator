@@ -3,11 +3,11 @@
 A self-contained progressive web app (PWA) for churches that makes the weekly digital bulletin. Staff use only, not for parishioners.
 
 - **Create from PDF:** builds the digital bulletin from the finished bulletin PDF, with the church's name, logo, favicon, colors, social media links and an Advertisements section at the end. The cover is left out unless you tick it; then you choose whether it becomes articles or stays one picture.
-- **Edit a digital bulletin:** makes small fixes (move, delete, retype, describe or replace pictures, split articles) without building again. A page you just built opens there with **Edit this page**.
+- **Edit a digital bulletin:** makes small fixes (move, delete, retype, describe or replace pictures, split articles, add or change links) without building again. A page you just built opens there with **Edit this page**.
 
 Everything runs in the browser. Nothing is uploaded.
 
-**Current version:** 1.8
+**Current version:** 1.9
 
 ## Install
 
