@@ -7,11 +7,11 @@ A self-contained progressive web app (PWA) for churches that makes the weekly di
 
 Everything runs in the browser. Nothing is uploaded.
 
-**Current version:** 1.9
+**Current version:** 1.10
 
 ## Install
 
-Open https://monthly7073.github.io/digital-bulletin-creator/ in Chrome or Edge and use the browser's Install option (or the app's Install app button). The installed app updates itself when a new version is published; the address never changes.
+Open https://iccols.github.io/digital-bulletin-creator/ in Chrome or Edge and use the browser's Install option (or the app's Install app button). The installed app updates itself when a new version is published; the address never changes.
 
 ## Versions
 
